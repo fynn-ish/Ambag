@@ -1,10 +1,10 @@
-# 💸 Ambag
+# Ambag
 
 > *"Ambag"* (Filipino) - to chip in, to contribute your share.
 
 **Ambag** is a Flutter app that makes splitting shared expenses among friends, roommates, students and families **fair, accurate and transparent**. Unlike a basic bill-splitting calculator, Ambag lets you choose *how* each entry is divided.
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
@@ -17,7 +17,7 @@
 | **Copy summary** | One tap to copy the results and paste to your group chat. |
 | **Offline** | Data is saved on your device. No account, no internet needed. |
 
-## 🧮 Split Methods
+## Split Methods
 
 ### 1. Equal Split
 Every expense is divided equally among the selected participants.
@@ -35,7 +35,7 @@ Each expense is divided in proportion to the number of days each person stayed.
 > Electricity ₱2,000. Four people stayed 30 days, Friend #4 stayed 8 days.
 > Total = 128 person-days → ₱468.75 for each full-month person, ₱125.00 for Friend #4.
 
-## 📱 How to use
+##  How to use
 1. Go to **Friends** and add the people you split with.
 2. Go to **Entries** → **New entry** → choose a split method.
 3. Name the entry, tick the participants (and enter days for Days-based).
@@ -73,7 +73,7 @@ Check everything with:
 flutter doctor
 ```
 
-## 🚀 Run Locally
+##  Run Locally
 ```bash
 git clone https://github.com/<your-username>/ambag.git
 cd ambag
@@ -87,16 +87,16 @@ flutter run           # pick a device when asked
 # or: flutter run -d chrome
 ```
 
-## 🧪 Tests
+##  Tests
 ```bash
 flutter test
 ```
 
-## 🔒 Scope & Limitations
+##  Scope & Limitations
 **Scope:** entry & expense management, user (friend) management, equal / item-based / days-based split, automatic calculation and summary, input validation.
 
 **Limitations:** manual data entry; no online payment processing; results depend on the information the user provides.
 
 
-## 📄 License
+##  License
 MIT (or whichever your school/org requires).
