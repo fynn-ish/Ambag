@@ -42,7 +42,7 @@ Each expense is divided in proportion to the number of days each person stayed.
 4. Tap **Add expense** for each bill/item.
 5. Scroll to **Summary** to see who pays what. Tap the copy icon to share.
 
-## 🗂 Project Structure
+##  Project Structure
 ```
 lib/
 ├── main.dart                  # App entry point
@@ -60,7 +60,7 @@ test/
 └── widget_test.dart           # Unit tests for the calculator
 ```
 
-## 🛠 Prerequisites
+##  Prerequisites
 - [Git](https://git-scm.com/downloads)
 - [Flutter SDK](https://docs.flutter.dev/get-started/install) (3.22+ recommended, includes Dart 3)
 - One of these to run the app:
